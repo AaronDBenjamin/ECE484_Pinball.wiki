@@ -18,11 +18,19 @@ For launch control, use an electromagnetic launcher, controlled by button for si
 
 # Schedule
 Week 1: Design dimensions of the play field and acquire parts.
+
 Week 2: Begin construction of base play field.
+
 Week 3: Finish construction of base play field. Add aesthetic flare.
+
 Week 4: Finalise electrical and mechanical components. Finalise rules of gameplay.
+
 Week 5: Continue work on electrical and mechanical components. Continue work on individual projects.
+
 Week 6: Finalise work on gameplay. Begin to intigrate individual projects.
+
 Week 7: Finalise individual projects. Polish gameplay.
+
 Week 8: Testing and polish.
+
 
