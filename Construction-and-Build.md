@@ -1,0 +1,1 @@
+On this page we will cover the construction and build process that we took for this project.
