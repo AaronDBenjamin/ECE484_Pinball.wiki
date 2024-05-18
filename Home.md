@@ -4,7 +4,7 @@
 ### Team members:
 ### Aaron Benjamin
 ### [Jess Grady](https://github.com/Tekdoc15/ECE_484_Final_Project_ind)
-### [William Metzger]()
+### [William Metzger](https://github.com/Ohun007/ECE484Pinball_launcher)
 
 For our ECE 484 group project, we would like to propose building a pinball machine. We plan on building the machine from wood and metal parts sourced ourselves, rather than the potentially provided cardboard kits. We believe that this method of construction will yield much greater durability and potential for interesting customization.
 	
